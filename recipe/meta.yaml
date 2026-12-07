@@ -1,4 +1,4 @@
-{% set version = "1.5.4" %}
+{% set version = "2.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/sits_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/sits/sits_{{ version }}.tar.gz
-  sha256: e7d0f6b711a97cc9234746a519bb909a4d62f07aa94994f9d1b78613de084b33
+  sha256: 02dcbdbc368619206f70cf30bbe8942ce7ca8b6a4d5f6c53cf3ffd82e5495c49
 
 build:
   skip: true  # [win]
